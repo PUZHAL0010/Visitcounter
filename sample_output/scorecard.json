@@ -1,0 +1,38 @@
+{
+  "source": "record_20250620_190324.mp4",
+  "repeat": 1,
+  "video_frames": 1502,
+  "video_fps": 25.033333333333335,
+  "speed": {
+    "fps": 36.7,
+    "x_real_time": 1.47,
+    "frames_read": 1502,
+    "frames_processed": 1502,
+    "fps_first_tenth": 38.16,
+    "fps_last_tenth": 36.47,
+    "wall_s_end_to_end": 41.77
+  },
+  "latency_ms": {
+    "p50": 264.1,
+    "p95": 314.2,
+    "max": 360.9
+  },
+  "cpu": {
+    "cpu_s": 200.4,
+    "avg_cores": 4.8,
+    "avg_load_pct_of_machine": 30.0
+  },
+  "memory_mb": {
+    "peak": 476,
+    "growth": 0.2,
+    "growth_per_min": 0.42
+  },
+  "output_check": {
+    "passed": true,
+    "problems": [],
+    "events": 6,
+    "visitors": 3,
+    "faces_table": 3,
+    "kill_test": "killed right after a database write; output checked, then rerun into the same --out"
+  }
+}

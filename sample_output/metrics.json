@@ -1,0 +1,27 @@
+{
+  "frames_read": 1502,
+  "frames_processed": 1502,
+  "wall_s": 40.93,
+  "fps": 36.7,
+  "latency_ms_p50": 264.1,
+  "latency_ms_p95": 314.2,
+  "latency_ms_max": 360.9,
+  "fps_by_tenth": [
+    38.16,
+    39.16,
+    37.17,
+    33.95,
+    34.2,
+    34.46,
+    36.18,
+    42.79,
+    36.09,
+    36.47
+  ],
+  "stage_latency_ms": {
+    "detection": 52.97,
+    "tracking": 0.04,
+    "recognition": 0.12,
+    "persistence": 0.35
+  }
+}
