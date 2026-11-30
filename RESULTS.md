@@ -1,5 +1,7 @@
 # RESULTS.md — KatoVision Performance & Evaluation Results
 
+**Demo Video:** [KatoVision AI — Hackathon Demo (YouTube)](https://youtu.be/hfMyd8urK_w?si=WGQjJ-K2cqrMW392)
+
 ## 1. Frozen Benchmark Progression (`record_20250620_190324.mp4`, 1502 frames, 60.0 s @ 25.03 fps, CPU-Only)
 
 Hardware: Windows, AMD Ryzen 7000 Series (16 logical cores), 24 GB RAM, `CPUExecutionProvider`.
